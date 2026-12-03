@@ -109,9 +109,7 @@
 ├─PROJECT_7.Diplom_project
 
     └─Diplom_Project_ML.ipynb
-
     └─README.md
-
     └─requirements.txt
 
     ├─data
