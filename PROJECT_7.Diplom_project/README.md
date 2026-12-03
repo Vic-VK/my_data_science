@@ -106,24 +106,43 @@
 
 Схематично основная директория проекта PROJECT_7.Diplom_project выглядит следующим образом (дерево файловой системы):
 ├─PROJECT_7.Diplom_project
+
     └─Diplom_Project_ML.ipynb
+
     └─README.md
+
     └─requirements.txt
+
     ├─data
+
         └─diagram1.png
+
         ...
+
         ...
+
         ...
+
         └─diagram20.png
+
     ├─plotly
+
         └─data.csv
+
         └─data_cleaned.zip
+
     ├─web
+
        ├─models
+
            └─pipeline_for_model.pkl
+
        ├─test
+
             └─x_test.csv
+
        └─client.py
+       
        └─server.py
 
 :arrow_up:[к оглавлению](#Оглавление)
