@@ -105,6 +105,7 @@
     - [server.py](web/server.py) - содержит интерфейс сервера, реализованный на Flask.
 
 Схематично основная директория проекта PROJECT_7.Diplom_project выглядит следующим образом (дерево файловой системы):
+
 ├─PROJECT_7.Diplom_project
 
     └─Diplom_Project_ML.ipynb
@@ -142,7 +143,7 @@
             └─x_test.csv
 
        └─client.py
-       
+
        └─server.py
 
 :arrow_up:[к оглавлению](#Оглавление)
