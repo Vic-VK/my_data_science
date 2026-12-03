@@ -107,6 +107,7 @@
 Схематично основная директория проекта PROJECT_7.Diplom_project выглядит следующим образом (дерево файловой системы):
 
 ├─PROJECT_7.Diplom_project
+
     └─Diplom_Project_ML.ipynb
     └─README.md
     └─requirements.txt
